@@ -22,6 +22,8 @@
   a { color: #8fb8ff; text-decoration-color: #3d5a8a; text-underline-offset: 2px; }
   a:hover { color: #6fdc8c; text-decoration-color: #6fdc8c; }
   .page { max-width: 880px; margin: 0 auto; padding: 0 20px 50px; }
+
+  /* Maintenance notice */
   .notice {
     background: #4a3410;
     border: 2px solid #d99a2b;
@@ -32,6 +34,8 @@
     font-size: 13px;
   }
   .notice b { color: #fff; }
+
+  /* Header */
   header.site {
     padding: 34px 0 22px;
     border-bottom: 3px solid #2d3339;
@@ -58,8 +62,12 @@
     padding-bottom: 2px;
   }
   nav.main a:hover { border-bottom-color: #ffb648; color: #ffb648; }
+
+  /* Intro */
   .intro { margin-bottom: 34px; }
   .intro p { margin: 0 0 10px; max-width: 700px; }
+
+  /* Server blocks */
   .server {
     background: #1a1d22;
     border: 2px solid #2f363d;
@@ -71,6 +79,7 @@
   .server.legacy { border-top: 5px solid #e09a3c; border-left: 5px solid #6b4a1f; }
   .server.soon   { border-top: 5px solid #7fa8e0; border-left: 5px solid #36506e; }
   .server.soon h2 { font-size: 18px; color: #cfd5da; }
+
   .srv-head { display: flex; gap: 18px; align-items: center; margin-bottom: 16px; }
   .cube {
     width: 56px; height: 56px; flex: none;
@@ -100,6 +109,7 @@
   .server.main .srv-kind   { color: #6fdc8c; }
   .server.legacy .srv-kind { color: #e0a55c; }
   .server.soon .srv-kind   { color: #9fb0c4; }
+
   h2 {
     font-family: Consolas, "Courier New", monospace;
     font-size: 22px;
@@ -116,7 +126,10 @@
     padding: 3px 10px; cursor: pointer;
   }
   button.copy:hover { background: #313a42; color: #fff; }
+
   .server p.desc { margin: 0 0 8px; color: #b5bec6; }
+
+  /* Version table */
   .ver-head {
     font-family: Consolas, "Courier New", monospace;
     font-size: 12px; letter-spacing: 1px; text-transform: uppercase;
@@ -133,6 +146,8 @@
   .no { color: #7b858e; }
   .soon { color: #e0a55c; }
   .mine { color: #fff; font-weight: bold; }
+
+  /* FAQ */
   section.block { margin-bottom: 36px; }
   h3.block-title {
     font-family: Consolas, "Courier New", monospace;
@@ -154,6 +169,7 @@
     background: #1a1d22; border: 1px solid #2f363d; border-left: 4px solid #5bbd6b;
     padding: 10px 14px; margin-bottom: 8px;
   }
+  .plugs.semi li { border-left-color: #7fa650; }
   .plugs.unmaint li { border-left-color: #8a6a1e; }
   .plugs.private li { border-left-color: #6f7f92; }
   .plugs .icon {
@@ -178,6 +194,8 @@
   #versions .ver-head + table tr:hover td, #versions table tr:hover td { background: #20252b; }
   .faq h4 { margin: 20px 0 4px; font-size: 14px; color: #fff; }
   .faq p { margin: 0; color: #b5bec6; max-width: 720px; }
+
+  /* Contact */
   .contact-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 30px; }
   .contact-list li { border-bottom: 1px solid #24292e; padding: 6px 0; }
   .contact-list .svc {
@@ -199,6 +217,7 @@
   .contact-list li:nth-child(4) { border-bottom-color: #5c4519; }
   .contact-list li:nth-child(5) { border-bottom-color: #5a3220; }
   .contact-list li:nth-child(6) { border-bottom-color: #5c4319; }
+
   footer {
     border-top: 3px solid #2d3339;
     margin-top: 40px; padding-top: 14px;
@@ -223,6 +242,7 @@
   <div class="notice">
     <b>All servers are currently under maintenance.</b> We are working on them. Check Discord for updates.
   </div>
+
   <header class="site">
     <a class="logo" href="#">3b5t<i>.</i>org</a>
     <p class="tagline"><b class="g">Anarchy Minecraft.</b> <b>Zero rules, forever.</b></p>
@@ -234,6 +254,7 @@
       <a href="#contact">Contact</a>
     </nav>
   </header>
+
   <div class="intro" id="servers">
     <p>
       3b5t is an anarchy Minecraft network. We have <b>zero rules</b>, and we will never add any.
@@ -244,6 +265,8 @@
       Both of them support <b>every version from Beta 1.6.x to the latest release</b>.
     </p>
   </div>
+
+  <!-- MAIN SERVER -->
   <div class="server main">
     <div class="srv-head">
       <div class="cube grass"></div>
@@ -263,6 +286,8 @@
       The full list is in the <a href="#versions">version list</a>.
     </p>
   </div>
+
+  <!-- LEGACY SERVER -->
   <div class="server legacy">
     <div class="srv-head">
       <div class="cube stone"></div>
@@ -280,6 +305,8 @@
       It uses the same plugins as the main server. See the <a href="#versions">version list</a>.
     </p>
   </div>
+
+  <!-- COMING SOON -->
   <div class="server soon">
     <div class="srv-head">
       <div class="cube dark"></div>
@@ -293,6 +320,8 @@
       <b>1.5.2</b>. The IPs will be posted here and on Discord when they are ready.
     </p>
   </div>
+
+  <!-- VERSIONS -->
   <section class="block" id="versions">
     <h3 class="block-title">Versions supported</h3>
     <p style="margin:0 0 6px; color:#b5bec6; max-width:720px;">
@@ -304,6 +333,7 @@
       1.9 to 1.21.10 through <a href="https://modrinth.com/plugin/viabackwards">ViaBackwards</a>,
       and versions after 1.21.11 through <a href="https://modrinth.com/plugin/viaversion">ViaVersion</a>.
     </p>
+
     <p class="ver-head">Beta &amp; legacy versions (Beta 1.6.x to 1.6.4)</p>
     <table>
       <tr><th>Version</th><th>Status / How</th></tr>
@@ -325,6 +355,7 @@
       <tr><td>1.6.4</td><td class="how ok">Supported &middot; LegacyBridge</td></tr>
       <tr><td>1.6.4 (Eaglercraft)</td><td class="how soon">Soon</td></tr>
     </table>
+
     <p class="ver-head blue">Post-legacy versions (1.7 to 1.15.2)</p>
     <table>
       <tr><th>Version</th><th>Status / How</th></tr>
@@ -344,6 +375,7 @@
       <tr><td>1.15.x</td><td class="how ok">Supported &middot; ViaBackwards</td></tr>
       <tr><td><span class="mine">1.15.2</span></td><td class="how">Legacy server base version</td></tr>
     </table>
+
     <p class="ver-head blue">Modern versions (1.16 to latest release)</p>
     <table>
       <tr><th>Version</th><th>Status / How</th></tr>
@@ -367,13 +399,15 @@
       <tr><td>Combat Test 8c (April Fools)</td><td class="how">Supported &middot; ViaAprilFools</td></tr>
     </table>
   </section>
+
   <section class="block" id="plugins">
     <h3 class="block-title">Plugins</h3>
     <p style="margin:0 0 6px; color:#b5bec6; max-width:720px;">
       I write plugins and mods for old Minecraft clients. These are the projects I maintain,
-      the ones I no longer maintain, and one private project.
+      the ones I only fix bugs on, the ones I no longer maintain, and one private project.
     </p>
-    <p class="sub-head">Maintained &middot; 6 projects</p>
+
+    <p class="sub-head">Maintained &middot; 4 projects</p>
     <ul class="plugs">
       <li>
         <img class="icon" src="icons/legacybridge.webp" alt="LegacyBridge icon" width="56" height="56">
@@ -395,30 +429,6 @@
             <a href="https://modrinth.com/plugin/aprilfoolsbridge" target="_blank" rel="noopener">Modrinth</a>
           </div>
           <p>Connects April Fools edition clients to modern servers.</p>
-        </div>
-      </li>
-      <li>
-        <img class="icon" src="icons/clientversionstatus.webp" alt="ClientVersionStatus icon" width="56" height="56">
-        <div class="pinfo">
-          <a class="pname" href="https://hangar.papermc.io/Nozen19/ClientVersionStatus" target="_blank" rel="noopener">ClientVersionStatus</a>
-          <div class="links">
-            <a href="https://hangar.papermc.io/Nozen19/ClientVersionStatus" target="_blank" rel="noopener">Hangar</a><span class="sep">&middot;</span>
-            <a href="https://modrinth.com/plugin/clientversionstatus" target="_blank" rel="noopener">Modrinth</a>
-          </div>
-          <p>Shows a player's real client version, even when it goes through ViaVersion, LegacyBridge, ViaBreak or Floodgate.</p>
-        </div>
-      </li>
-      <li>
-        <img class="icon" src="icons/universalauth.webp" alt="UniversalAuth icon" width="56" height="56">
-        <div class="pinfo">
-          <a class="pname" href="https://modrinth.com/plugin/universalauth" target="_blank" rel="noopener">UniversalAuth</a>
-          <div class="links">
-            <a href="https://modrinth.com/plugin/universalauth" target="_blank" rel="noopener">Modrinth</a><span class="sep">&middot;</span>
-            <a href="https://www.curseforge.com/minecraft/bukkit-plugins/universalauth" target="_blank" rel="noopener">CurseForge</a><span class="sep">&middot;</span>
-            <a href="https://www.spigotmc.org/resources/universalauth.141666/" target="_blank" rel="noopener">SpigotMC</a><span class="sep">&middot;</span>
-            <a href="https://www.spigotmc.org/resources/universalauth-1-7-port.142010/" target="_blank" rel="noopener">SpigotMC (1.7 port)</a>
-          </div>
-          <p>Register and login plugin for servers with <span style="font-family:Consolas,monospace">online-mode=false</span>. The Modrinth version includes 1.7 and earlier.</p>
         </div>
       </li>
       <li>
@@ -445,6 +455,35 @@
         </div>
       </li>
     </ul>
+
+    <p class="sub-head">Semi-maintained &middot; 2 projects</p>
+    <ul class="plugs semi">
+      <li>
+        <img class="icon" src="icons/clientversionstatus.webp" alt="ClientVersionStatus icon" width="56" height="56">
+        <div class="pinfo">
+          <a class="pname" href="https://hangar.papermc.io/Nozen19/ClientVersionStatus" target="_blank" rel="noopener">ClientVersionStatus</a>
+          <div class="links">
+            <a href="https://hangar.papermc.io/Nozen19/ClientVersionStatus" target="_blank" rel="noopener">Hangar</a><span class="sep">&middot;</span>
+            <a href="https://modrinth.com/plugin/clientversionstatus" target="_blank" rel="noopener">Modrinth</a>
+          </div>
+          <p>Shows a player's real client version, even when it goes through ViaVersion, LegacyBridge, ViaBreak or Floodgate. Bug fixes only.</p>
+        </div>
+      </li>
+      <li>
+        <img class="icon" src="icons/universalauth.webp" alt="UniversalAuth icon" width="56" height="56">
+        <div class="pinfo">
+          <a class="pname" href="https://modrinth.com/plugin/universalauth" target="_blank" rel="noopener">UniversalAuth</a>
+          <div class="links">
+            <a href="https://modrinth.com/plugin/universalauth" target="_blank" rel="noopener">Modrinth</a><span class="sep">&middot;</span>
+            <a href="https://www.curseforge.com/minecraft/bukkit-plugins/universalauth" target="_blank" rel="noopener">CurseForge</a><span class="sep">&middot;</span>
+            <a href="https://www.spigotmc.org/resources/universalauth.141666/" target="_blank" rel="noopener">SpigotMC</a><span class="sep">&middot;</span>
+            <a href="https://www.spigotmc.org/resources/universalauth-1-7-port.142010/" target="_blank" rel="noopener">SpigotMC (1.7 port)</a>
+          </div>
+          <p>Register and login plugin for servers with <span style="font-family:Consolas,monospace">online-mode=false</span>. The Modrinth version includes 1.7 and earlier. Bug fixes only.</p>
+        </div>
+      </li>
+    </ul>
+
     <p class="sub-head">Public and unmaintained &middot; 2 projects</p>
     <ul class="plugs unmaint">
       <li>
@@ -469,6 +508,7 @@
         </div>
       </li>
     </ul>
+
     <p class="sub-head">Private &middot; 1 project</p>
     <ul class="plugs private">
       <li>
@@ -481,6 +521,7 @@
       </li>
     </ul>
   </section>
+
   <section class="block" id="faq">
     <h3 class="block-title">FAQ</h3>
     <div class="faq">
@@ -492,22 +533,26 @@
         will never add them. Beta 1.7.3 and 1.5.2 servers are coming soon. All servers are
         currently under maintenance.
       </p>
+
       <h4>Who is Nozen19?</h4>
       <p>
         I am the owner of 3b5t. I make Paper plugins and mods that help old Minecraft clients
-        join modern servers and worlds. I maintain six projects, I have two public projects
-        that I no longer maintain, and one private project. The full list is in the
+        join modern servers and worlds. I maintain four projects, I only fix bugs on two,
+        I have two public projects that I no longer maintain, and one private project.
+        The full list is in the
         <a href="#plugins">Plugins</a> section.
       </p>
       <p>
         Some people know me as <a href="https://www.roblox.com/users/5445902716/profile">3b_5t</a>
         or SacredTomatoes. More links are in the <a href="#contact">Contact</a> section.
       </p>
+
       <h4>Are we related to 3b5t.net?</h4>
       <p>
         No. That is a coincidence, and I am not even sure it exists. My only idea of it
         is <a href="https://www.youtube.com/@3b5tChronicles/videos">3b5t Chronicles</a> on YouTube.
       </p>
+
       <h4>Is this really named after 2b2t?</h4>
       <p>
         Yes and no. I first made the name when three friends wanted a Bedrock realm.
@@ -517,6 +562,7 @@
       </p>
     </div>
   </section>
+
   <section class="block" id="contact">
     <h3 class="block-title">Contact</h3>
     <p style="margin:0 0 12px; color:#b5bec6;">You can find me as <b>Nozen19</b> on these sites:</p>
@@ -529,10 +575,12 @@
       <li><span class="svc">SpigotMC</span> <a class="handle" href="https://www.spigotmc.org/members/nozen19.2648390/" target="_blank" rel="noopener">@Nozen19</a></li>
     </ul>
   </section>
+
   <footer>
     3b5t Network &middot; play.3b5t.org &middot; legacy.play.3b5t.org
   </footer>
 </div>
+
 <div class="toast" id="toast">IP copied</div>
 <script>
   var copies = document.querySelectorAll('.copy');
